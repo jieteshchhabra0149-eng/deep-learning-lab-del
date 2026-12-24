@@ -1,0 +1,56 @@
+{
+  "dataset": "Fashion-MNIST",
+  "train_size": 2000,
+  "test_size": 600,
+  "seed": 42,
+  "epochs": 4,
+  "device": "cpu",
+  "extension": "serpentine",
+  "results": [
+    {
+      "name": "GRU last state",
+      "pooling": "last",
+      "patch_order": "raster",
+      "accuracy": 0.6466666666666666,
+      "macro_f1": 0.6415955987986267,
+      "parameters": 14746,
+      "training_seconds": 1.263077032999945,
+      "train_loss": [
+        2.0285695943832396,
+        1.3293614625930785,
+        1.0781164135932921,
+        0.9262891364097595
+      ]
+    },
+    {
+      "name": "Attention GRU",
+      "pooling": "attention",
+      "patch_order": "raster",
+      "accuracy": 0.56,
+      "macro_f1": 0.5203144563477881,
+      "parameters": 17147,
+      "training_seconds": 2.568358098999852,
+      "train_loss": [
+        2.1855767364501952,
+        1.6865298471450805,
+        1.3482387285232544,
+        1.1762652378082274
+      ]
+    },
+    {
+      "name": "Serpentine attention",
+      "pooling": "attention",
+      "patch_order": "serpentine",
+      "accuracy": 0.6516666666666666,
+      "macro_f1": 0.627628267720648,
+      "parameters": 17147,
+      "training_seconds": 6.829289703999848,
+      "train_loss": [
+        2.1869298067092897,
+        1.712094832420349,
+        1.2996496744155883,
+        1.0509839725494385
+      ]
+    }
+  ]
+}

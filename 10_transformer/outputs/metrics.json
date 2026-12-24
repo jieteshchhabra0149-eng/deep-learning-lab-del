@@ -1,0 +1,54 @@
+{
+  "dataset": "Fashion-MNIST",
+  "train_size": 2000,
+  "test_size": 600,
+  "epochs": 4,
+  "seed": 42,
+  "learning_rate": 0.002,
+  "device": "cpu",
+  "gpu_memory_definition": "peak PyTorch allocated GPU memory during training; null on CPU",
+  "results": [
+    {
+      "name": "CNN baseline",
+      "accuracy": 0.735,
+      "macro_f1": 0.737284548750349,
+      "parameters": 55338,
+      "training_seconds": 10.79218351999998,
+      "peak_allocated_gpu_MiB": null,
+      "train_loss": [
+        1.6904910516738891,
+        0.8557464118003846,
+        0.6977127199172973,
+        0.6057551670074462
+      ]
+    },
+    {
+      "name": "Transformer sinusoidal",
+      "accuracy": 0.66,
+      "macro_f1": 0.6541169111988612,
+      "parameters": 40810,
+      "training_seconds": 6.820613950000052,
+      "peak_allocated_gpu_MiB": null,
+      "train_loss": [
+        2.0554454278945924,
+        1.2825366983413695,
+        1.053149272918701,
+        0.9237698059082031
+      ]
+    },
+    {
+      "name": "Transformer learned PE",
+      "accuracy": 0.685,
+      "macro_f1": 0.6787140629732301,
+      "parameters": 41770,
+      "training_seconds": 6.924718114999905,
+      "peak_allocated_gpu_MiB": null,
+      "train_loss": [
+        1.918951442718506,
+        1.2158809266090393,
+        0.9636428217887878,
+        0.8275260453224182
+      ]
+    }
+  ]
+}

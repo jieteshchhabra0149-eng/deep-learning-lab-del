@@ -1,0 +1,23 @@
+Dataset revision 0b2714987fa478483af9968de7c934580d0bb9a2; CNN train/val/test [1200, 300, 300]
+plain_bn_aug epoch 1: train acc=0.165, val acc=0.107, val loss=2.2915
+plain_bn_aug epoch 2: train acc=0.246, val acc=0.163, val loss=2.1384
+plain_bn_aug epoch 3: train acc=0.282, val acc=0.313, val loss=1.9501
+plain_bn_aug held-out: {'accuracy': 0.2733333333333333, 'loss': 1.9743414624532063} trainable params: 32314 secs: 22.74
+residual_bn_aug epoch 1: train acc=0.191, val acc=0.213, val loss=2.2172
+residual_bn_aug epoch 2: train acc=0.277, val acc=0.217, val loss=2.0629
+residual_bn_aug epoch 3: train acc=0.311, val acc=0.340, val loss=1.8127
+residual_bn_aug held-out: {'accuracy': 0.34, 'loss': 1.8464481910069783} trainable params: 32314 secs: 20.04
+plain_no_bn_no_aug epoch 1: train acc=0.103, val acc=0.103, val loss=2.3021
+plain_no_bn_no_aug epoch 2: train acc=0.103, val acc=0.137, val loss=2.2290
+plain_no_bn_no_aug epoch 3: train acc=0.177, val acc=0.190, val loss=2.1223
+plain_no_bn_no_aug held-out: {'accuracy': 0.17666666666666667, 'loss': 2.1862211577097574} trainable params: 32170 secs: 19.79
+Transfer train/val/test [500, 200, 200]; ImageNet-1K SqueezeNet1.1 weights
+squeezenet_frozen epoch 1: train acc=0.246, val acc=0.455, val loss=1.6788
+squeezenet_frozen epoch 2: train acc=0.532, val acc=0.555, val loss=1.2721
+squeezenet_frozen epoch 3: train acc=0.618, val acc=0.630, val loss=1.1466
+squeezenet_frozen held-out: {'accuracy': 0.65, 'loss': 1.149397723674774} trainable params: 5130 secs: 19.79
+squeezenet_partial_finetune epoch 1: train acc=0.260, val acc=0.475, val loss=1.6435
+squeezenet_partial_finetune epoch 2: train acc=0.548, val acc=0.585, val loss=1.2037
+squeezenet_partial_finetune epoch 3: train acc=0.630, val acc=0.630, val loss=1.1177
+squeezenet_partial_finetune held-out: {'accuracy': 0.655, 'loss': 1.175647848844528} trainable params: 202314 secs: 17.92
+Grad-CAM: predicted=ship, true=ship, map peak before normalization=0.50671589

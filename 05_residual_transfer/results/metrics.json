@@ -1,0 +1,263 @@
+{
+  "dataset_revision": "0b2714987fa478483af9968de7c934580d0bb9a2",
+  "device": "cpu",
+  "seed": 42,
+  "torch_version": "2.16.0+cpu",
+  "torchvision_version": "0.29.2+cpu",
+  "cnn_split_sizes": [
+    1200,
+    300,
+    300
+  ],
+  "cnn_results": [
+    {
+      "model": "plain_bn_aug",
+      "epochs": 3,
+      "history": [
+        {
+          "epoch": 1,
+          "train": {
+            "accuracy": 0.165,
+            "loss": 2.2513719463348387
+          },
+          "validation": {
+            "accuracy": 0.10666666666666667,
+            "loss": 2.291500473022461
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "accuracy": 0.24583333333333332,
+            "loss": 2.1097108618418376
+          },
+          "validation": {
+            "accuracy": 0.16333333333333333,
+            "loss": 2.1383905665079754
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "accuracy": 0.2816666666666667,
+            "loss": 2.000491622289022
+          },
+          "validation": {
+            "accuracy": 0.31333333333333335,
+            "loss": 1.9501498476664225
+          }
+        }
+      ],
+      "test": {
+        "accuracy": 0.2733333333333333,
+        "loss": 1.9743414624532063
+      },
+      "parameter_count": 32314,
+      "trainable_parameter_count": 32314,
+      "training_seconds": 22.742029111000193
+    },
+    {
+      "model": "residual_bn_aug",
+      "epochs": 3,
+      "history": [
+        {
+          "epoch": 1,
+          "train": {
+            "accuracy": 0.19083333333333333,
+            "loss": 2.2855122152964276
+          },
+          "validation": {
+            "accuracy": 0.21333333333333335,
+            "loss": 2.217245117823283
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "accuracy": 0.27666666666666667,
+            "loss": 2.0213918479283652
+          },
+          "validation": {
+            "accuracy": 0.21666666666666667,
+            "loss": 2.0629282792409263
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "accuracy": 0.31083333333333335,
+            "loss": 1.8814340003331502
+          },
+          "validation": {
+            "accuracy": 0.34,
+            "loss": 1.8127175601323446
+          }
+        }
+      ],
+      "test": {
+        "accuracy": 0.34,
+        "loss": 1.8464481910069783
+      },
+      "parameter_count": 32314,
+      "trainable_parameter_count": 32314,
+      "training_seconds": 20.03612635399986
+    },
+    {
+      "model": "plain_no_bn_no_aug",
+      "epochs": 3,
+      "history": [
+        {
+          "epoch": 1,
+          "train": {
+            "accuracy": 0.10333333333333333,
+            "loss": 2.310324926376343
+          },
+          "validation": {
+            "accuracy": 0.10333333333333333,
+            "loss": 2.3021002864837645
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "accuracy": 0.10333333333333333,
+            "loss": 2.2798653825124107
+          },
+          "validation": {
+            "accuracy": 0.13666666666666666,
+            "loss": 2.229032866160075
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "accuracy": 0.1775,
+            "loss": 2.1665440591176353
+          },
+          "validation": {
+            "accuracy": 0.19,
+            "loss": 2.1223073895772298
+          }
+        }
+      ],
+      "test": {
+        "accuracy": 0.17666666666666667,
+        "loss": 2.1862211577097574
+      },
+      "parameter_count": 32170,
+      "trainable_parameter_count": 32170,
+      "training_seconds": 19.790529130000095
+    }
+  ],
+  "transfer_split_sizes": [
+    500,
+    200,
+    200
+  ],
+  "weights": "SqueezeNet1_1_Weights.IMAGENET1K_V1",
+  "transfer_results": [
+    {
+      "model": "squeezenet_frozen",
+      "epochs": 3,
+      "history": [
+        {
+          "epoch": 1,
+          "train": {
+            "accuracy": 0.246,
+            "loss": 2.1339981603622435
+          },
+          "validation": {
+            "accuracy": 0.455,
+            "loss": 1.678804988861084
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "accuracy": 0.532,
+            "loss": 1.4305302934646607
+          },
+          "validation": {
+            "accuracy": 0.555,
+            "loss": 1.2721483135223388
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "accuracy": 0.618,
+            "loss": 1.1758590002059937
+          },
+          "validation": {
+            "accuracy": 0.63,
+            "loss": 1.1466041803359985
+          }
+        }
+      ],
+      "test": {
+        "accuracy": 0.65,
+        "loss": 1.149397723674774
+      },
+      "parameter_count": 727626,
+      "trainable_parameter_count": 5130,
+      "training_seconds": 19.791800793999982
+    },
+    {
+      "model": "squeezenet_partial_finetune",
+      "epochs": 3,
+      "history": [
+        {
+          "epoch": 1,
+          "train": {
+            "accuracy": 0.26,
+            "loss": 2.1120106439590454
+          },
+          "validation": {
+            "accuracy": 0.475,
+            "loss": 1.6434854507446288
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "accuracy": 0.548,
+            "loss": 1.3900119409561158
+          },
+          "validation": {
+            "accuracy": 0.585,
+            "loss": 1.2037174224853515
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "accuracy": 0.63,
+            "loss": 1.152597370147705
+          },
+          "validation": {
+            "accuracy": 0.63,
+            "loss": 1.1177115726470948
+          }
+        }
+      ],
+      "test": {
+        "accuracy": 0.655,
+        "loss": 1.175647848844528
+      },
+      "parameter_count": 727626,
+      "trainable_parameter_count": 202314,
+      "training_seconds": 17.924655065000024
+    }
+  ],
+  "gradcam": {
+    "predicted": "ship",
+    "true": "ship",
+    "feature_map_shape": [
+      512,
+      5,
+      5
+    ],
+    "raw_gradcam_peak": 0.5067158937454224,
+    "finite_gradients": true
+  }
+}

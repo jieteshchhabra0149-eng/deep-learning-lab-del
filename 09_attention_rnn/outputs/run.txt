@@ -1,0 +1,18 @@
+Actual run output (environment-only font and path messages omitted)
+PASS: patch extraction, serpentine mapping, attention normalization and gradients.
+Dataset: Fashion-MNIST official train/test; balanced subsets 2000/600; seed=42; device=cpu
+GRU last state: epoch 1/4, train loss 2.0286
+GRU last state: epoch 2/4, train loss 1.3294
+GRU last state: epoch 3/4, train loss 1.0781
+GRU last state: epoch 4/4, train loss 0.9263
+RESULT GRU last state: accuracy=0.6467, macro-F1=0.6416, params=14746, time=1.26s
+Attention GRU: epoch 1/4, train loss 2.1856
+Attention GRU: epoch 2/4, train loss 1.6865
+Attention GRU: epoch 3/4, train loss 1.3482
+Attention GRU: epoch 4/4, train loss 1.1763
+RESULT Attention GRU: accuracy=0.5600, macro-F1=0.5203, params=17147, time=2.57s
+Serpentine attention: epoch 1/4, train loss 2.1869
+Serpentine attention: epoch 2/4, train loss 1.7121
+Serpentine attention: epoch 3/4, train loss 1.2996
+Serpentine attention: epoch 4/4, train loss 1.0510
+RESULT Serpentine attention: accuracy=0.6517, macro-F1=0.6276, params=17147, time=6.83s

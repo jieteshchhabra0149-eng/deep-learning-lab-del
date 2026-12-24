@@ -11,3 +11,5 @@ datasets/
 *.gz
 *.zip
 .env
+.data/
+reruns/

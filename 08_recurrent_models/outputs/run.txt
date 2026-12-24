@@ -1,0 +1,19 @@
+Device: CPU; torch 2.16.0+cpu
+
+Gradient propagation: dh_T/dh_0 (isolated scalar linear recurrence)
+recurrent weight 0.5: gradient magnitudes ['0.5', '0.0312', '0.000977', '9.54e-07', '9.31e-10', '9.09e-13']
+recurrent weight 1.0: gradient magnitudes ['1', '1', '1', '1', '1', '1']
+recurrent weight 1.5: gradient magnitudes ['1.5', '7.59', '57.7', '3.33e+03', '1.92e+05', '1.11e+07']
+Exploding parameter gradient: before clipping=3.84e+06, after clipping=1
+
+Synthetic delayed-bit memory task (held-out examples)
+SimpleRNN  params=  722 train_s=2.05 test_acc=1.000 final_loss=0.0002
+LSTM       params= 2738 train_s=2.73 test_acc=1.000 final_loss=0.0001
+GRU        params= 2066 train_s=4.41 test_acc=1.000 final_loss=0.0000
+
+Real sentiment classification, masked padded sequences
+Raw sentiment rows: 3000; unique unambiguous normalized sentences: 2979
+UCI sentiment-labelled sentences: 2979 rows; train=2084 validation=447 test=448; vocabulary=3502
+Single GRU           params=118466 train_s=6.11 validation_acc=0.611 test_acc=0.625 macro_F1=0.591 padding_invariance_diff=0.00e+00
+Stacked GRU          params=124802 train_s=11.15 validation_acc=0.622 test_acc=0.625 macro_F1=0.592 padding_invariance_diff=0.00e+00
+Bidirectional GRU    params=124866 train_s=22.45 validation_acc=0.617 test_acc=0.612 macro_F1=0.580 padding_invariance_diff=0.00e+00

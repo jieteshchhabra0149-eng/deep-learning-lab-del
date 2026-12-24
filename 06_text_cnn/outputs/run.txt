@@ -1,0 +1,18 @@
+AG News real rows: candidate train pool=120000, test pool=7600; selected 2400 train/480 val/480 official test; vocab=12002, seed=42, torch=2.16.0+cpu
+mean_pool         epoch 1: loss=1.3601, val acc=0.4083, val F1=0.3769
+mean_pool         epoch 2: loss=1.2468, val acc=0.5792, val F1=0.5759
+mean_pool         epoch 3: loss=1.0581, val acc=0.6646, val F1=0.6625
+mean_pool         test accuracy=0.6583, macro-F1=0.6580; noisy acc=0.5708, noisy F1=0.5630; parameters=576,292; 1.53s
+cnn               epoch 1: loss=1.3604, val acc=0.4667, val F1=0.4587
+cnn               epoch 2: loss=1.0544, val acc=0.5687, val F1=0.5458
+cnn               epoch 3: loss=0.7624, val acc=0.6188, val F1=0.6094
+cnn               test accuracy=0.6417, macro-F1=0.6336; noisy acc=0.5854, noisy F1=0.5740; parameters=599,620; 7.50s
+gated_cnn         epoch 1: loss=1.3359, val acc=0.4708, val F1=0.4412
+gated_cnn         epoch 2: loss=0.9712, val acc=0.5979, val F1=0.5890
+gated_cnn         epoch 3: loss=0.5932, val acc=0.6854, val F1=0.6836
+gated_cnn         test accuracy=0.6667, macro-F1=0.6601; noisy acc=0.6229, noisy F1=0.6147; parameters=622,756; 19.08s
+noise_trained_cnn epoch 1: loss=1.3701, val acc=0.4333, val F1=0.4215
+noise_trained_cnn epoch 2: loss=1.0856, val acc=0.5958, val F1=0.5791
+noise_trained_cnn epoch 3: loss=0.8075, val acc=0.6813, val F1=0.6766
+noise_trained_cnn test accuracy=0.6458, macro-F1=0.6408; noisy acc=0.6333, noisy F1=0.6257; parameters=599,620; 8.17s
+Saved measured results (metrics.json and accuracy.png)
