@@ -1,0 +1,83 @@
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Matplotlib is building the font cache; this may take a moment.
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Experiment 3 | DEL | AI-assisted reference implementation
+Seed=42; NumPy=2.3.5; CPU; metrics from executed code.
+Gradient check plain: max absolute error 2.29e-11
+Gradient check residual: max absolute error 2.15e-11
+Batch       : updates=  70, MSE=0.230725, w=[ 1.89537584 -0.59030534]
+Stochastic  : updates=4200, MSE=0.011503, w=[ 2.69736384 -0.58870715]
+Mini-batch  : updates= 420, MSE=0.011161, w=[ 2.69150801 -0.6061695 ]
+Fashion-MNIST sizes: train=1500 val=500 test=1000
+Each split balanced across 10 classes; official train/validation disjoint; official test not used in training.
+momentum_constant         train=83.1% val=75.2% test=73.5% gap=+7.9% epochs=12 evaluated=12 params=55050 time=3.14s
+momentum_scheduled        train=86.3% val=78.2% test=76.9% gap=+8.1% epochs=12 evaluated=12 params=55050 time=1.21s
+nesterov_constant         train=92.8% val=79.8% test=78.5% gap=+13.0% epochs=12 evaluated=12 params=55050 time=2.20s
+nesterov_scheduled        train=88.6% val=77.4% test=77.4% gap=+11.2% epochs=12 evaluated=12 params=55050 time=0.60s
+adam_constant             train=82.8% val=72.4% test=72.4% gap=+10.4% epochs=12 evaluated=12 params=55050 time=1.61s
+adam_scheduled            train=87.1% val=77.2% test=77.1% gap=+9.9% epochs=12 evaluated=12 params=55050 time=1.07s
+rmsprop_constant          train=87.7% val=76.0% test=76.4% gap=+11.7% epochs=12 evaluated=12 params=55050 time=1.18s
+rmsprop_scheduled         train=84.9% val=76.2% test=77.2% gap=+8.7% epochs=12 evaluated=12 params=55050 time=1.64s
+plain_overfit             train=100.0% val=68.4% test=70.7% gap=+31.6% epochs=35 evaluated=35 params=85642 time=2.09s
+dropout                   train=98.5% val=70.4% test=70.2% gap=+28.1% epochs=35 evaluated=35 params=85642 time=1.12s
+l2                        train=100.0% val=69.4% test=71.7% gap=+30.6% epochs=35 evaluated=35 params=85642 time=0.97s
+augmentation              train=81.0% val=67.4% test=68.1% gap=+13.6% epochs=35 evaluated=35 params=85642 time=0.70s
+early_stopping            train=91.5% val=71.4% test=71.6% gap=+20.1% epochs=15 evaluated=11 params=85642 time=0.18s
+plain_mlp                 train=82.8% val=72.4% test=72.4% gap=+10.4% epochs=12 evaluated=12 params=55050 time=0.35s
+residual_mlp              train=84.7% val=74.4% test=72.3% gap=+10.3% epochs=12 evaluated=12 params=55050 time=0.33s
+Wrote numerical metrics, loss histories and 4 plots. Test metrics are descriptive, not used for model selection.

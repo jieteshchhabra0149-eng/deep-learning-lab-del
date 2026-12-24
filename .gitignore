@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+cache/
+data/
+datasets/
+*.pt
+*.pth
+*.ckpt
+*.gz
+*.zip
+.env

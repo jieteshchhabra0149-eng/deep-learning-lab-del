@@ -1,0 +1,16 @@
+experiment,optimizer,initial_lr,lr_schedule,dropout,l2,augmentation,early_stop,residual,train_size,parameters,epochs,evaluated_epoch,train_loss,val_loss,test_loss,train_accuracy,val_accuracy,test_accuracy,accuracy_gap,train_seconds
+momentum_constant,momentum,0.04,constant,0.0,0.0,False,False,False,1500,55050,12,12,0.483354,0.862156,0.879754,0.831333,0.752,0.735,0.079333,3.144
+momentum_scheduled,momentum,0.04,exponential,0.0,0.0,False,False,False,1500,55050,12,12,0.369762,0.606593,0.605816,0.863333,0.782,0.769,0.081333,1.211
+nesterov_constant,nesterov,0.04,constant,0.0,0.0,False,False,False,1500,55050,12,12,0.225841,0.630091,0.648507,0.928,0.798,0.785,0.13,2.202
+nesterov_scheduled,nesterov,0.04,exponential,0.0,0.0,False,False,False,1500,55050,12,12,0.331033,0.625695,0.640789,0.886,0.774,0.774,0.112,0.595
+adam_constant,adam,0.002,constant,0.0,0.0,False,False,False,1500,55050,12,12,0.521392,0.833047,0.877515,0.828,0.724,0.724,0.104,1.609
+adam_scheduled,adam,0.002,exponential,0.0,0.0,False,False,False,1500,55050,12,12,0.39027,0.584464,0.595589,0.870667,0.772,0.771,0.098667,1.067
+rmsprop_constant,rmsprop,0.001,constant,0.0,0.0,False,False,False,1500,55050,12,12,0.364981,0.603987,0.617878,0.877333,0.76,0.764,0.117333,1.183
+rmsprop_scheduled,rmsprop,0.001,exponential,0.0,0.0,False,False,False,1500,55050,12,12,0.450878,0.613375,0.626538,0.849333,0.762,0.772,0.087333,1.636
+plain_overfit,adam,0.002,constant,0.0,0.0,False,False,False,200,85642,35,35,0.021539,1.145297,1.11183,1.0,0.684,0.707,0.316,2.092
+dropout,adam,0.002,constant,0.5,0.0,False,False,False,200,85642,35,35,0.112866,0.99471,0.936342,0.985,0.704,0.702,0.281,1.123
+l2,adam,0.002,constant,0.0,0.005,False,False,False,200,85642,35,35,0.050783,0.904652,0.907094,1.0,0.694,0.717,0.306,0.966
+augmentation,adam,0.002,constant,0.0,0.0,True,False,False,200,85642,35,35,0.43137,0.913045,0.894874,0.81,0.674,0.681,0.136,0.7
+early_stopping,adam,0.002,constant,0.0,0.0,False,True,False,200,85642,15,11,0.280236,0.79629,0.824217,0.915,0.714,0.716,0.201,0.183
+plain_mlp,adam,0.002,constant,0.0,0.0,False,False,False,1500,55050,12,12,0.521392,0.833047,0.877515,0.828,0.724,0.724,0.104,0.352
+residual_mlp,adam,0.002,constant,0.0,0.0,False,False,True,1500,55050,12,12,0.477647,0.827034,0.850672,0.846667,0.744,0.723,0.102667,0.332

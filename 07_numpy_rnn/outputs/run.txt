@@ -1,0 +1,28 @@
+Gradient check Wx: maximum absolute difference 9.882e-12
+Gradient check Wh: maximum absolute difference 9.333e-12
+Gradient check bh: maximum absolute difference 8.056e-12
+Gradient check Wy: maximum absolute difference 7.186e-12
+Gradient check by: maximum absolute difference 9.755e-12
+Dataset: (3000, 24, 13) speakers [np.str_('george'), np.str_('jackson'), np.str_('lucas'), np.str_('nicolas'), np.str_('theo'), np.str_('yweweler')]
+Train speakers: [np.str_('george'), np.str_('jackson'), np.str_('lucas'), np.str_('nicolas')] Validation: theo Test: yweweler
+Split shapes: 2000 500 500
+epoch  1: train loss=1.7417; validation accuracy=0.662
+epoch  5: train loss=0.3363; validation accuracy=0.766
+epoch 10: train loss=0.1676; validation accuracy=0.754
+epoch 15: train loss=0.1179; validation accuracy=0.838
+epoch 20: train loss=0.0708; validation accuracy=0.804
+epoch 25: train loss=0.0334; validation accuracy=0.824
+epoch 30: train loss=0.0310; validation accuracy=0.804
+epoch 35: train loss=0.0178; validation accuracy=0.794
+Best validation 0.838; held-out speaker test accuracy=0.844
+Confusion matrix (rows true, columns predicted):
+ [[46  2  1  0  0  0  0  0  0  1]
+ [ 0 48  0  0  1  1  0  0  0  0]
+ [16  0 34  0  0  0  0  0  0  0]
+ [ 2  0  5 43  0  0  0  0  0  0]
+ [ 0  2  0  0 48  0  0  0  0  0]
+ [ 0  0  0  0  0 47  0  0  0  3]
+ [ 0  0  0 26  0  0 21  0  3  0]
+ [ 0  0  0  0  0  0  0 50  0  0]
+ [ 0  0  0  0  0  0  8  0 42  0]
+ [ 0  2  0  0  0  4  1  0  0 43]]

@@ -1,0 +1,4 @@
+method,batch_size,epochs,updates,slope,intercept,mse
+Batch,60,70,70,1.89538,-0.59031,0.230725
+Stochastic,1,70,4200,2.69736,-0.58871,0.011503
+Mini-batch,10,70,420,2.69151,-0.60617,0.011161

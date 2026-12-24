@@ -1,0 +1,26 @@
+Input: [1.0, -2.0, 0.5]; weights: [0.4, -0.3, 0.2]; bias: -0.2
+relu: preactivation z=0.900000; output y=0.900000; dy/dx=[ 0.4 -0.3  0.2]
+
+Activation comparison at z=1, and centered finite-difference derivative checks:
+sigmoid     : f(1)= 0.731059, f'(1)= 0.196612, max_abs_derivative_error=6.309e-12
+tanh        : f(1)= 0.761594, f'(1)= 0.419974, max_abs_derivative_error=3.268e-11
+relu        : f(1)= 1.000000, f'(1)= 1.000000, max_abs_derivative_error=1.565e-11
+leaky_relu  : f(1)= 1.000000, f'(1)= 1.000000, max_abs_derivative_error=1.565e-11
+gelu        : f(1)= 0.841345, f'(1)= 1.083315, max_abs_derivative_error=2.253e-11
+silu        : f(1)= 0.731059, f'(1)= 0.927671, max_abs_derivative_error=2.607e-11
+
+Gradient flow in 12 scalar layers with fixed weight 1.1, bias 0:
+initial input x=-2.0:
+  sigmoid     : |dy_12/dx|=1.846214e-08
+  tanh        : |dy_12/dx|=8.318417e-04
+  relu        : |dy_12/dx|=0.000000e+00
+  leaky_relu  : |dy_12/dx|=3.138428e-24
+  gelu        : |dy_12/dx|=8.728604e-05
+  silu        : |dy_12/dx|=8.818167e-05
+initial input x=2.0:
+  sigmoid     : |dy_12/dx|=1.325182e-08
+  tanh        : |dy_12/dx|=8.318417e-04
+  relu        : |dy_12/dx|=3.138428e+00
+  leaky_relu  : |dy_12/dx|=3.138428e+00
+  gelu        : |dy_12/dx|=3.714173e+00
+  silu        : |dy_12/dx|=8.238143e+00

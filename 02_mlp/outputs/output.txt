@@ -1,0 +1,25 @@
+Perceptron AND: truth=[0, 0, 0, 1], pred=[0, 0, 0, 1], accuracy=1.0000
+Perceptron XOR: truth=[0, 1, 1, 0], pred=[1, 1, 0, 0], accuracy=0.5000
+XOR is not linearly separable; one linear decision boundary cannot solve it.
+Finite differences: checked 17 parameters; max absolute gradient error=8.337e-12
+Hidden-layer MLP XOR: loss=0.002566, predictions=[0, 1, 1, 0], accuracy=1.0000
+
+Actual Fashion-MNIST: balanced train=5000, validation=1000, held-out test=2000; 10 classes.
+Architecture: 784 -> 64 ReLU -> 10 softmax; minibatch 128, epochs=10, learning rate=0.12, seed=7.
+zero    final train loss=2.3027, train acc=0.1000, val loss=2.3027, val acc=0.1000
+random  final train loss=1.8054, train acc=0.5026, val loss=1.7870, val acc=0.5030
+xavier  final train loss=1.3227, train acc=0.5692, val loss=1.3368, val acc=0.5600
+he      final train loss=1.1581, train acc=0.5962, val loss=1.1779, val acc=0.5940
+Best final validation accuracy initializer: he
+Held-out test (selected model only): loss=1.2072, accuracy=0.5905
+Confusion matrix (rows true labels, columns predicted):
+[[118  63   3   3   0   1   6   0   6   0]
+ [  0 199   0   1   0   0   0   0   0   0]
+ [  1 140  41   0  10   3   0   0   5   0]
+ [  0 179   0  18   0   0   1   0   2   0]
+ [  0 129   7   0  61   0   2   0   1   0]
+ [  0   0   0   0   0 175   0   8   2  15]
+ [ 22  90  11   1  51   5  15   0   5   0]
+ [  0   0   0   0   0   7   0 172   0  21]
+ [  0   6   0   0   0   0   0   4 190   0]
+ [  0   0   0   0   0   3   0   4   1 192]]
