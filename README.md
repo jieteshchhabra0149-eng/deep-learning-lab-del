@@ -1,6 +1,6 @@
 # Deep Learning Engineering Lab (DEL)
 
-Ten **AI-assisted learning/reference implementations** with reproducible code, explanations, numerical checks, and real measured outputs for individual review. This private repository is not a claim of independent student authorship. Re-run and understand each experiment; make and document your own design decisions for items 6, 9 and 10, and check the instructor's academic-integrity and submission rules before using it in an assessment.
+Ten **AI-assisted learning/reference implementations** with reproducible code, explanations, numerical checks, and real measured outputs for individual review. This public repository is not a claim of independent student authorship. Re-run and understand each experiment; make and document your own design decisions for items 6, 9 and 10, and check the instructor's academic-integrity and submission rules before using it in an assessment.
 
 ## Experiment index and actual results
 
@@ -46,4 +46,4 @@ python run_lab.py all
 - Items 6, 9 and 10 explicitly ask for student-designed extensions. The included illustrative extensions are AI-assisted examples, not the student's own design. Choose or modify a design, state your own hypothesis, run the appropriate ablation yourself, and document the result. See [Design and viva worksheet](DESIGN_AND_VIVA.md).
 - Item 7 uses real FSDD recordings converted to MFCCs because the course's prepared feature files were not supplied. Replace the dataset if the instructor requires a specific file.
 - Item 10's GPU memory field is `null` / N/A on the verified CPU run; the script records actual peak CUDA memory when run on CUDA with `--device cuda`. Do not invent a GPU metric.
-- This is a private review repository. If the instructor needs access, share it through GitHub access settings or follow the instructor's repository visibility requirements. No Classroom submission was made.
+- This repository is public and can be viewed using its GitHub URL. Follow the instructor's submission requirements. No Classroom submission was made.
